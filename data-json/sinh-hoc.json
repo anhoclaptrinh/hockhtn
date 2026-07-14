@@ -1,0 +1,352 @@
+[
+  {
+    "id": 1,
+    "cauhoi": "Tế bào là gì?",
+    "dapan": "Đơn vị cấu tạo cơ bản của cơ thể sống",
+    "luachon": [
+      "Đơn vị cấu tạo cơ bản của cơ thể sống",
+      "Đơn vị đo kích thước của sinh vật",
+      "Một loại mô trong cơ thể",
+      "Cơ quan nhỏ nhất của cơ thể"
+    ],
+    "subject": "sinh-hoc",
+    "grade": 8,
+    "explain": "Tế bào là đơn vị cấu tạo cơ bản của mọi cơ thể sống. Mọi sinh vật đều được cấu tạo từ một hoặc nhiều tế bào."
+  },
+  {
+    "id": 2,
+    "cauhoi": "Mô là gì?",
+    "dapan": "Tập hợp các tế bào có cấu tạo giống nhau, cùng thực hiện một chức năng",
+    "luachon": [
+      "Tập hợp các tế bào có cấu tạo giống nhau, cùng thực hiện một chức năng",
+      "Một loại tế bào đặc biệt",
+      "Cơ quan trong cơ thể",
+      "Hệ thống các cơ quan"
+    ],
+    "subject": "sinh-hoc",
+    "grade": 8,
+    "explain": "Mô là tập hợp các tế bào chuyên hóa, có cấu tạo giống nhau và cùng thực hiện một chức năng nhất định. Ví dụ: mô cơ, mô thần kinh."
+  },
+  {
+    "id": 3,
+    "cauhoi": "Cơ quan là gì?",
+    "dapan": "Nhiều mô kết hợp với nhau tạo thành, cùng thực hiện một chức năng nhất định",
+    "luachon": [
+      "Nhiều mô kết hợp với nhau tạo thành, cùng thực hiện một chức năng nhất định",
+      "Một tế bào đơn lẻ",
+      "Toàn bộ cơ thể sinh vật",
+      "Một hệ thống các cơ quan"
+    ],
+    "subject": "sinh-hoc",
+    "grade": 8,
+    "explain": "Cơ quan được cấu tạo từ nhiều loại mô khác nhau, phối hợp với nhau để thực hiện một chức năng nhất định. Ví dụ: tim, phổi, dạ dày."
+  },
+  {
+    "id": 4,
+    "cauhoi": "Hệ cơ quan là gì?",
+    "dapan": "Nhiều cơ quan kết hợp với nhau tạo thành, cùng thực hiện một chức năng sống",
+    "luachon": [
+      "Nhiều cơ quan kết hợp với nhau tạo thành, cùng thực hiện một chức năng sống",
+      "Một cơ quan duy nhất",
+      "Tập hợp các tế bào giống nhau",
+      "Một loại mô"
+    ],
+    "subject": "sinh-hoc",
+    "grade": 8,
+    "explain": "Hệ cơ quan là tập hợp các cơ quan phối hợp với nhau để thực hiện một hoặc một số chức năng sống. Ví dụ: hệ tiêu hóa, hệ tuần hoàn, hệ hô hấp."
+  },
+  {
+    "id": 5,
+    "cauhoi": "Quá trình quang hợp ở thực vật diễn ra ở bộ phận nào?",
+    "dapan": "Lá cây (lục lạp)",
+    "luachon": [
+      "Lá cây (lục lạp)",
+      "Rễ cây",
+      "Thân cây",
+      "Hoa"
+    ],
+    "subject": "sinh-hoc",
+    "grade": 6,
+    "explain": "Quang hợp chủ yếu diễn ra ở lá cây, trong các bào quan gọi là lục lạp. Lá cây có diệp lục (chlorophyll) giúp hấp thụ năng lượng ánh sáng mặt trời."
+  },
+  {
+    "id": 6,
+    "cauhoi": "Phương trình quang hợp tổng quát?",
+    "dapan": "CO₂ + H₂O → (ánh sáng, diệp lục) → C₆H₁₂O₆ + O₂",
+    "luachon": [
+      "CO₂ + H₂O → (ánh sáng, diệp lục) → C₆H₁₂O₆ + O₂",
+      "C₆H₁₂O₆ + O₂ → CO₂ + H₂O + năng lượng",
+      "CO₂ + O₂ → C₆H₁₂O₆ + H₂O",
+      "N₂ + H₂O → C₆H₁₂O₆ + O₂"
+    ],
+    "subject": "sinh-hoc",
+    "grade": 6,
+    "explain": "Quang hợp: 6CO₂ + 6H₂O → (ánh sáng, diệp lục) → C₆H₁₂O₆ + 6O₂. Đây là quá trình tổng hợp chất hữu cơ từ chất vô cơ nhờ năng lượng ánh sáng."
+  },
+  {
+    "id": 7,
+    "cauhoi": "Hệ tuần hoàn của người gồm những thành phần chính nào?",
+    "dapan": "Tim và hệ thống mạch máu (động mạch, tĩnh mạch, mao mạch)",
+    "luachon": [
+      "Tim và hệ thống mạch máu (động mạch, tĩnh mạch, mao mạch)",
+      "Chỉ có tim",
+      "Tim và phổi",
+      "Động mạch và tĩnh mạch"
+    ],
+    "subject": "sinh-hoc",
+    "grade": 8,
+    "explain": "Hệ tuần hoàn gồm tim (bơm máu) và hệ thống mạch máu: động mạch (đưa máu từ tim đi), tĩnh mạch (đưa máu về tim), mao mạch (nối động mạch và tĩnh mạch)."
+  },
+  {
+    "id": 8,
+    "cauhoi": "Chức năng của hồng cầu là gì?",
+    "dapan": "Vận chuyển khí oxi và cacbon đioxit",
+    "luachon": [
+      "Vận chuyển khí oxi và cacbon đioxit",
+      "Bảo vệ cơ thể chống vi khuẩn",
+      "Đông máu",
+      "Sản xuất kháng thể"
+    ],
+    "subject": "sinh-hoc",
+    "grade": 8,
+    "explain": "Hồng cầu chứa huyết sắc tố (hemoglobin) có chức năng vận chuyển khí O₂ từ phổi đến các tế bào và vận chuyển CO₂ từ tế bào về phổi."
+  },
+  {
+    "id": 9,
+    "cauhoi": "Vai trò của thận trong cơ thể?",
+    "dapan": "Lọc máu, loại bỏ chất thải và điều hòa lượng nước trong cơ thể",
+    "luachon": [
+      "Lọc máu, loại bỏ chất thải và điều hòa lượng nước trong cơ thể",
+      "Sản xuất máu",
+      "Tiêu hóa thức ăn",
+      "Điều khiển cơ thể"
+    ],
+    "subject": "sinh-hoc",
+    "grade": 8,
+    "explain": "Thận có vai trò lọc máu, loại bỏ các chất thải và độc tố ra khỏi cơ thể qua nước tiểu, đồng thời điều hòa lượng nước và các chất điện giải trong máu."
+  },
+  {
+    "id": 10,
+    "cauhoi": "Enzim là gì?",
+    "dapan": "Chất xúc tác sinh học, được tạo ra bởi cơ thể sống",
+    "luachon": [
+      "Chất xúc tác sinh học, được tạo ra bởi cơ thể sống",
+      "Một loại vitamin",
+      "Hormone tăng trưởng",
+      "Chất dinh dưỡng"
+    ],
+    "subject": "sinh-hoc",
+    "grade": 8,
+    "explain": "Enzim là chất xúc tác sinh học có bản chất protein, được tạo ra bởi các tế bào sống. Enzim làm tăng tốc độ phản ứng hóa học trong cơ thể mà không bị biến đổi."
+  },
+  {
+    "id": 11,
+    "cauhoi": "Hệ thần kinh trung ương gồm những bộ phận nào?",
+    "dapan": "Não bộ và tủy sống",
+    "luachon": [
+      "Não bộ và tủy sống",
+      "Não và các dây thần kinh",
+      "Tủy sống và hạch thần kinh",
+      "Các noron và dây thần kinh"
+    ],
+    "subject": "sinh-hoc",
+    "grade": 8,
+    "explain": "Hệ thần kinh trung ương gồm não bộ (nằm trong hộp sọ) và tủy sống (nằm trong ống sống). Đây là trung tâm điều khiển mọi hoạt động của cơ thể."
+  },
+  {
+    "id": 12,
+    "cauhoi": "Phản xạ có điều kiện là gì?",
+    "dapan": "Phản xạ được hình thành trong quá trình sống, không di truyền",
+    "luachon": [
+      "Phản xạ được hình thành trong quá trình sống, không di truyền",
+      "Phản xạ bẩm sinh, di truyền",
+      "Phản xạ của tủy sống",
+      "Phản ứng tự động của cơ thể"
+    ],
+    "subject": "sinh-hoc",
+    "grade": 8,
+    "explain": "Phản xạ có điều kiện là phản xạ được hình thành trong đời sống cá thể, không di truyền. Ví dụ: thói quen đánh răng, tập thể dục buổi sáng."
+  },
+  {
+    "id": 13,
+    "cauhoi": "Vitamin A có nhiều trong loại thực phẩm nào?",
+    "dapan": "Cà rốt, bí đỏ, gan động vật",
+    "luachon": [
+      "Cà rốt, bí đỏ, gan động vật",
+      "Chanh, cam, bưởi",
+      "Cá biển, tôm, cua",
+      "Thịt bò, trứng, sữa"
+    ],
+    "subject": "sinh-hoc",
+    "grade": 8,
+    "explain": "Vitamin A có nhiều trong các thực phẩm có màu đỏ, cam, vàng như cà rốt, bí đỏ, đu đủ, và trong gan động vật. Vitamin A cần cho thị giác và sự phát triển của xương."
+  },
+  {
+    "id": 14,
+    "cauhoi": "Chức năng của ADN là gì?",
+    "dapan": "Lưu giữ và truyền đạt thông tin di truyền",
+    "luachon": [
+      "Lưu giữ và truyền đạt thông tin di truyền",
+      "Tổng hợp protein cho tế bào",
+      "Cung cấp năng lượng cho tế bào",
+      "Vận chuyển chất trong tế bào"
+    ],
+    "subject": "sinh-hoc",
+    "grade": 9,
+    "explain": "ADN (axit đêoxiribônuclêic) có chức năng lưu giữ, bảo quản và truyền đạt thông tin di truyền qua các thế hệ tế bào và cơ thể."
+  },
+  {
+    "id": 15,
+    "cauhoi": "Đột biến gen là gì?",
+    "dapan": "Sự thay đổi trong cấu trúc của gen",
+    "luachon": [
+      "Sự thay đổi trong cấu trúc của gen",
+      "Sự nhân đôi của ADN",
+      "Quá trình tổng hợp protein",
+      "Sự phân chia tế bào"
+    ],
+    "subject": "sinh-hoc",
+    "grade": 9,
+    "explain": "Đột biến gen là những biến đổi trong cấu trúc của gen, liên quan đến một hoặc một số cặp nucleotit. Đột biến gen có thể có lợi, có hại hoặc trung tính."
+  },
+  {
+    "id": 16,
+    "cauhoi": "Miễn dịch là gì?",
+    "dapan": "Khả năng của cơ thể chống lại các tác nhân gây bệnh",
+    "luachon": [
+      "Khả năng của cơ thể chống lại các tác nhân gây bệnh",
+      "Khả năng hấp thụ dinh dưỡng",
+      "Quá trình tiêu hóa thức ăn",
+      "Sự trao đổi chất của cơ thể"
+    ],
+    "subject": "sinh-hoc",
+    "grade": 8,
+    "explain": "Miễn dịch là khả năng của cơ thể nhận biết và chống lại các tác nhân gây bệnh (vi khuẩn, virus, ...) nhờ hệ thống miễn dịch."
+  },
+  {
+    "id": 17,
+    "cauhoi": "Hiện tượng thụ phấn ở thực vật là gì?",
+    "dapan": "Sự vận chuyển hạt phấn từ nhị đến núm nhụy",
+    "luachon": [
+      "Sự vận chuyển hạt phấn từ nhị đến núm nhụy",
+      "Sự kết hợp giữa tế bào sinh dục đực và cái",
+      "Sự phát triển của hạt phấn",
+      "Sự hình thành quả và hạt"
+    ],
+    "subject": "sinh-hoc",
+    "grade": 6,
+    "explain": "Thụ phấn là hiện tượng hạt phấn từ nhị được vận chuyển đến núm nhụy của hoa. Có thể nhờ gió, côn trùng, nước hoặc tự thụ phấn."
+  },
+  {
+    "id": 18,
+    "cauhoi": "Quần thể sinh vật là gì?",
+    "dapan": "Tập hợp các cá thể cùng loài, sống trong một khoảng không gian xác định",
+    "luachon": [
+      "Tập hợp các cá thể cùng loài, sống trong một khoảng không gian xác định",
+      "Tập hợp nhiều loài khác nhau trong cùng khu vực",
+      "Toàn bộ sinh vật trên Trái Đất",
+      "Một cá thể đơn lẻ"
+    ],
+    "subject": "sinh-hoc",
+    "grade": 9,
+    "explain": "Quần thể là tập hợp các cá thể cùng một loài, sống trong một khoảng không gian xác định, vào một thời điểm nhất định và có khả năng sinh sản tạo thế hệ mới."
+  },
+  {
+    "id": 19,
+    "cauhoi": "Hệ sinh thái gồm những thành phần nào?",
+    "dapan": "Quần xã sinh vật và môi trường sống (nhân tố vô sinh)",
+    "luachon": [
+      "Quần xã sinh vật và môi trường sống (nhân tố vô sinh)",
+      "Chỉ có các sinh vật sống",
+      "Chỉ có môi trường không khí và đất",
+      "Các loài thực vật và động vật"
+    ],
+    "subject": "sinh-hoc",
+    "grade": 9,
+    "explain": "Hệ sinh thái bao gồm quần xã sinh vật (các sinh vật sống) và môi trường sống (nhân tố vô sinh như đất, nước, không khí, ánh sáng)."
+  },
+  {
+    "id": 20,
+    "cauhoi": "Chuỗi thức ăn là gì?",
+    "dapan": "Dãy các loài sinh vật có mối quan hệ dinh dưỡng với nhau",
+    "luachon": [
+      "Dãy các loài sinh vật có mối quan hệ dinh dưỡng với nhau",
+      "Các loài sinh vật sống cùng khu vực",
+      "Quá trình trao đổi chất của sinh vật",
+      "Sự phân bố sinh vật trong tự nhiên"
+    ],
+    "subject": "sinh-hoc",
+    "grade": 9,
+    "explain": "Chuỗi thức ăn là một dãy các loài sinh vật có mối quan hệ dinh dưỡng với nhau, mỗi loài là một mắt xích, ăn mắt xích phía trước và bị mắt xích phía sau ăn."
+  },
+  {
+    "id": 21,
+    "cauhoi": "Nội bào là gì?",
+    "dapan": "Môi trường bên trong tế bào",
+    "luachon": [
+      "Môi trường bên trong tế bào",
+      "Màng tế bào",
+      "Chất gian bào",
+      "Nhân tế bào"
+    ],
+    "subject": "sinh-hoc",
+    "grade": 8,
+    "explain": "Nội bào là phần chất lỏng bên trong tế bào, bao gồm bào tương và các bào quan, nơi diễn ra các quá trình trao đổi chất của tế bào."
+  },
+  {
+    "id": 22,
+    "cauhoi": "Hormone là gì?",
+    "dapan": "Chất hóa học do tuyến nội tiết tiết ra, tác động đến các cơ quan trong cơ thể",
+    "luachon": [
+      "Chất hóa học do tuyến nội tiết tiết ra, tác động đến các cơ quan trong cơ thể",
+      "Một loại enzim tiêu hóa",
+      "Chất dinh dưỡng từ thức ăn",
+      "Kháng thể chống bệnh"
+    ],
+    "subject": "sinh-hoc",
+    "grade": 8,
+    "explain": "Hormone là các chất hóa học do tuyến nội tiết tiết ra, được vận chuyển theo máu đến các cơ quan đích để điều hòa các quá trình sinh lý của cơ thể."
+  },
+  {
+    "id": 23,
+    "cauhoi": "Lưới thức ăn là gì?",
+    "dapan": "Tập hợp các chuỗi thức ăn đan xen nhau trong hệ sinh thái",
+    "luachon": [
+      "Tập hợp các chuỗi thức ăn đan xen nhau trong hệ sinh thái",
+      "Một chuỗi thức ăn đơn lẻ",
+      "Quan hệ cộng sinh giữa các loài",
+      "Sự cạnh tranh thức ăn giữa các loài"
+    ],
+    "subject": "sinh-hoc",
+    "grade": 9,
+    "explain": "Lưới thức ăn là tập hợp các chuỗi thức ăn có nhiều mắt xích chung, tạo thành một mạng lưới phức tạp thể hiện mối quan hệ dinh dưỡng trong hệ sinh thái."
+  },
+  {
+    "id": 24,
+    "cauhoi": "Quá trình hô hấp tế bào diễn ra ở đâu?",
+    "dapan": "Ti thể (mitochondria)",
+    "luachon": [
+      "Ti thể (mitochondria)",
+      "Nhân tế bào",
+      "Lục lạp",
+      "Màng tế bào"
+    ],
+    "subject": "sinh-hoc",
+    "grade": 8,
+    "explain": "Hô hấp tế bào diễn ra chủ yếu ở ti thể (mitochondria) - bào quan được mệnh danh là 'nhà máy năng lượng' của tế bào, nơi tạo ra ATP."
+  },
+  {
+    "id": 25,
+    "cauhoi": "Các biện pháp tránh thai gồm?",
+    "dapan": "Sử dụng bao cao su, thuốc tránh thai, vòng tránh thai, triệt sản",
+    "luachon": [
+      "Sử dụng bao cao su, thuốc tránh thai, vòng tránh thai, triệt sản",
+      "Chỉ dùng bao cao su",
+      "Uống thuốc bổ, tập thể dục",
+      "Ăn uống điều độ"
+    ],
+    "subject": "sinh-hoc",
+    "grade": 8,
+    "explain": "Các biện pháp tránh thai phổ biến: sử dụng bao cao su (ngăn tinh trùng gặp trứng), thuốc tránh thai (ức chế rụng trứng), vòng tránh thai, triệt sản."
+  }
+]

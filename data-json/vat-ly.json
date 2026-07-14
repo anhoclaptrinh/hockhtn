@@ -1,0 +1,352 @@
+[
+  {
+    "id": 1,
+    "cauhoi": "Vận tốc là gì?",
+    "dapan": "Đại lượng cho biết mức độ nhanh hay chậm của chuyển động",
+    "luachon": [
+      "Đại lượng cho biết mức độ nhanh hay chậm của chuyển động",
+      "Khoảng cách giữa hai điểm",
+      "Thời gian để đi hết một quãng đường",
+      "Lực tác dụng lên vật"
+    ],
+    "subject": "vat-ly",
+    "grade": 8,
+    "explain": "Vận tốc là đại lượng vật lý cho biết mức độ nhanh hay chậm của chuyển động. Công thức: v = s/t, trong đó s là quãng đường, t là thời gian."
+  },
+  {
+    "id": 2,
+    "cauhoi": "Đơn vị đo vận tốc trong hệ SI là gì?",
+    "dapan": "m/s",
+    "luachon": [
+      "m/s",
+      "km/h",
+      "m/phút",
+      "cm/s"
+    ],
+    "subject": "vat-ly",
+    "grade": 8,
+    "explain": "Đơn vị đo vận tốc trong hệ SI (Système International) là mét trên giây (m/s). Ngoài ra còn dùng km/h, 1 m/s = 3,6 km/h."
+  },
+  {
+    "id": 3,
+    "cauhoi": "Lực là gì?",
+    "dapan": "Tác dụng đẩy, kéo của vật này lên vật khác",
+    "luachon": [
+      "Tác dụng đẩy, kéo của vật này lên vật khác",
+      "Khối lượng của vật",
+      "Trọng lượng của vật",
+      "Năng lượng của vật"
+    ],
+    "subject": "vat-ly",
+    "grade": 6,
+    "explain": "Lực là tác dụng đẩy hoặc kéo của vật này lên vật khác. Lực có thể làm biến dạng vật, thay đổi chuyển động của vật. Đơn vị đo lực là Newton (N)."
+  },
+  {
+    "id": 4,
+    "cauhoi": "Định luật II Newton được phát biểu thế nào?",
+    "dapan": "Gia tốc của vật tỉ lệ thuận với lực tác dụng và tỉ lệ nghịch với khối lượng",
+    "luachon": [
+      "Gia tốc của vật tỉ lệ thuận với lực tác dụng và tỉ lệ nghịch với khối lượng",
+      "Vật đứng yên sẽ tiếp tục đứng yên nếu không chịu lực tác dụng",
+      "Lực và phản lực luôn cùng phương, ngược chiều",
+      "Công bằng lực nhân quãng đường"
+    ],
+    "subject": "vat-ly",
+    "grade": 8,
+    "explain": "Định luật II Newton: Gia tốc của một vật tỉ lệ thuận với lực tác dụng lên vật và tỉ lệ nghịch với khối lượng của vật. Công thức: a = F/m."
+  },
+  {
+    "id": 5,
+    "cauhoi": "Áp suất là gì?",
+    "dapan": "Độ lớn của áp lực trên một đơn vị diện tích bị ép",
+    "luachon": [
+      "Độ lớn của áp lực trên một đơn vị diện tích bị ép",
+      "Lực tác dụng lên một vật",
+      "Trọng lượng của vật",
+      "Khối lượng riêng của vật"
+    ],
+    "subject": "vat-ly",
+    "grade": 8,
+    "explain": "Áp suất là độ lớn của áp lực trên một đơn vị diện tích bị ép. Công thức: p = F/S, đơn vị là Pascal (Pa) hay N/m²."
+  },
+  {
+    "id": 6,
+    "cauhoi": "Công cơ học phụ thuộc vào những yếu tố nào?",
+    "dapan": "Lực tác dụng và quãng đường dịch chuyển",
+    "luachon": [
+      "Lực tác dụng và quãng đường dịch chuyển",
+      "Khối lượng và vận tốc của vật",
+      "Thời gian và công suất",
+      "Nhiệt độ và áp suất"
+    ],
+    "subject": "vat-ly",
+    "grade": 8,
+    "explain": "Công cơ học phụ thuộc vào lực tác dụng vào vật và quãng đường vật dịch chuyển. Công thức: A = F × s. Đơn vị là Joule (J)."
+  },
+  {
+    "id": 7,
+    "cauhoi": "Định luật về công phát biểu thế nào?",
+    "dapan": "Không một máy cơ đơn giản nào cho lợi về công",
+    "luachon": [
+      "Không một máy cơ đơn giản nào cho lợi về công",
+      "Máy cơ đơn giản cho lợi về công",
+      "Công luôn được bảo toàn",
+      "Công phụ thuộc vào lực và vận tốc"
+    ],
+    "subject": "vat-ly",
+    "grade": 8,
+    "explain": "Định luật về công: Không một máy cơ đơn giản nào cho ta lợi về công. Nếu lợi về lực thì thiệt về đường đi và ngược lại, công thực hiện là như nhau."
+  },
+  {
+    "id": 8,
+    "cauhoi": "Công suất là gì?",
+    "dapan": "Công thực hiện được trong một đơn vị thời gian",
+    "luachon": [
+      "Công thực hiện được trong một đơn vị thời gian",
+      "Lực tác dụng lên vật",
+      "Năng lượng của vật",
+      "Vận tốc thực hiện công"
+    ],
+    "subject": "vat-ly",
+    "grade": 8,
+    "explain": "Công suất là đại lượng đặc trưng cho tốc độ thực hiện công, được tính bằng công thực hiện trong một đơn vị thời gian. Công thức: P = A/t, đơn vị là Watt (W)."
+  },
+  {
+    "id": 9,
+    "cauhoi": "Nhiệt năng của vật là gì?",
+    "dapan": "Tổng động năng của các phân tử cấu tạo nên vật",
+    "luachon": [
+      "Tổng động năng của các phân tử cấu tạo nên vật",
+      "Nhiệt lượng vật nhận được",
+      "Nhiệt độ của vật",
+      "Công mà vật thực hiện"
+    ],
+    "subject": "vat-ly",
+    "grade": 8,
+    "explain": "Nhiệt năng của một vật là tổng động năng của các phân tử cấu tạo nên vật. Nhiệt năng thay đổi khi vật thực hiện công hoặc truyền nhiệt."
+  },
+  {
+    "id": 10,
+    "cauhoi": "Hiện tượng khuếch tán là gì?",
+    "dapan": "Sự chuyển động hỗn độn của các nguyên tử, phân tử vào khoảng cách giữa các nguyên tử, phân tử của chất khác",
+    "luachon": [
+      "Sự chuyển động hỗn độn của các nguyên tử, phân tử vào khoảng cách giữa các nguyên tử, phân tử của chất khác",
+      "Sự hòa tan chất rắn trong chất lỏng",
+      "Sự đối lưu của chất lỏng",
+      "Sự bay hơi của chất lỏng"
+    ],
+    "subject": "vat-ly",
+    "grade": 8,
+    "explain": "Khuếch tán là hiện tượng các nguyên tử, phân tử của chất này chuyển động vào khoảng cách giữa các nguyên tử, phân tử của chất khác do chuyển động nhiệt hỗn độn."
+  },
+  {
+    "id": 11,
+    "cauhoi": "Nhiệt lượng là gì?",
+    "dapan": "Phần nhiệt năng mà vật nhận thêm hoặc mất bớt đi trong quá trình truyền nhiệt",
+    "luachon": [
+      "Phần nhiệt năng mà vật nhận thêm hoặc mất bớt đi trong quá trình truyền nhiệt",
+      "Nhiệt độ của vật",
+      "Động năng của các phân tử",
+      "Khối lượng của vật"
+    ],
+    "subject": "vat-ly",
+    "grade": 8,
+    "explain": "Nhiệt lượng là phần nhiệt năng mà vật nhận thêm hoặc mất bớt đi trong quá trình truyền nhiệt. Đơn vị nhiệt lượng là Joule (J) hoặc calo (cal)."
+  },
+  {
+    "id": 12,
+    "cauhoi": "Công thức tính nhiệt lượng thu vào của một vật?",
+    "dapan": "Q = m × c × Δt",
+    "luachon": [
+      "Q = m × c × Δt",
+      "Q = m × Δt",
+      "Q = c × Δt",
+      "Q = m × c"
+    ],
+    "subject": "vat-ly",
+    "grade": 8,
+    "explain": "Công thức tính nhiệt lượng thu vào: Q = m × c × Δt, trong đó m là khối lượng (kg), c là nhiệt dung riêng (J/kg.K), Δt là độ tăng nhiệt độ."
+  },
+  {
+    "id": 13,
+    "cauhoi": "Định luật bảo toàn năng lượng phát biểu thế nào?",
+    "dapan": "Năng lượng không tự sinh ra cũng không tự mất đi, chỉ chuyển từ dạng này sang dạng khác",
+    "luachon": [
+      "Năng lượng không tự sinh ra cũng không tự mất đi, chỉ chuyển từ dạng này sang dạng khác",
+      "Năng lượng có thể tự sinh ra",
+      "Năng lượng luôn giảm dần theo thời gian",
+      "Năng lượng chỉ tồn tại ở dạng nhiệt năng"
+    ],
+    "subject": "vat-ly",
+    "grade": 9,
+    "explain": "Định luật bảo toàn năng lượng: Năng lượng không tự sinh ra cũng không tự mất đi, nó chỉ chuyển từ dạng này sang dạng khác hoặc từ vật này sang vật khác."
+  },
+  {
+    "id": 14,
+    "cauhoi": "Dòng điện là gì?",
+    "dapan": "Dòng chuyển dời có hướng của các hạt mang điện tích",
+    "luachon": [
+      "Dòng chuyển dời có hướng của các hạt mang điện tích",
+      "Dòng chuyển động của các nguyên tử",
+      "Sự di chuyển của các phân tử",
+      "Sự nhiễm điện của vật"
+    ],
+    "subject": "vat-ly",
+    "grade": 7,
+    "explain": "Dòng điện là dòng chuyển dời có hướng của các hạt mang điện tích. Trong kim loại, dòng điện là dòng chuyển dời có hướng của các electron tự do."
+  },
+  {
+    "id": 15,
+    "cauhoi": "Hiệu điện thế là gì?",
+    "dapan": "Đại lượng đặc trưng cho khả năng sinh công của điện trường",
+    "luachon": [
+      "Đại lượng đặc trưng cho khả năng sinh công của điện trường",
+      "Cường độ dòng điện",
+      "Điện trở của mạch",
+      "Công suất điện"
+    ],
+    "subject": "vat-ly",
+    "grade": 7,
+    "explain": "Hiệu điện thế là đại lượng đặc trưng cho khả năng sinh công của điện trường khi làm di chuyển điện tích. Đơn vị là Vôn (V)."
+  },
+  {
+    "id": 16,
+    "cauhoi": "Định luật Ôm phát biểu thế nào?",
+    "dapan": "Cường độ dòng điện trong dây dẫn tỉ lệ thuận với hiệu điện thế và tỉ lệ nghịch với điện trở",
+    "luachon": [
+      "Cường độ dòng điện trong dây dẫn tỉ lệ thuận với hiệu điện thế và tỉ lệ nghịch với điện trở",
+      "Cường độ dòng điện tỉ lệ thuận với điện trở",
+      "Hiệu điện thế tỉ lệ nghịch với cường độ dòng điện",
+      "Điện trở không phụ thuộc vào hiệu điện thế"
+    ],
+    "subject": "vat-ly",
+    "grade": 9,
+    "explain": "Định luật Ôm: Cường độ dòng điện (I) chạy qua dây dẫn tỉ lệ thuận với hiệu điện thế (U) hai đầu dây và tỉ lệ nghịch với điện trở (R) của dây: I = U/R."
+  },
+  {
+    "id": 17,
+    "cauhoi": "Điện trở của dây dẫn phụ thuộc vào những yếu tố nào?",
+    "dapan": "Chiều dài, tiết diện, vật liệu và nhiệt độ",
+    "luachon": [
+      "Chiều dài, tiết diện, vật liệu và nhiệt độ",
+      "Chỉ phụ thuộc vào chiều dài",
+      "Chỉ phụ thuộc vào vật liệu",
+      "Không phụ thuộc vào yếu tố nào"
+    ],
+    "subject": "vat-ly",
+    "grade": 9,
+    "explain": "Điện trở của dây dẫn tỉ lệ thuận với chiều dài, tỉ lệ nghịch với tiết diện và phụ thuộc vào vật liệu làm dây (điện trở suất) và nhiệt độ."
+  },
+  {
+    "id": 18,
+    "cauhoi": "Công thức tính công suất điện?",
+    "dapan": "P = U × I",
+    "luachon": [
+      "P = U × I",
+      "P = U / I",
+      "P = I / U",
+      "P = U² × R"
+    ],
+    "subject": "vat-ly",
+    "grade": 9,
+    "explain": "Công suất điện được tính bằng công thức P = U × I, trong đó U là hiệu điện thế (V), I là cường độ dòng điện (A). Đơn vị công suất là Watt (W)."
+  },
+  {
+    "id": 19,
+    "cauhoi": "Nam châm có mấy cực?",
+    "dapan": "2 cực: Bắc (N) và Nam (S)",
+    "luachon": [
+      "2 cực: Bắc (N) và Nam (S)",
+      "1 cực duy nhất",
+      "3 cực: Bắc, Nam, Trung",
+      "4 cực"
+    ],
+    "subject": "vat-ly",
+    "grade": 7,
+    "explain": "Nam châm có hai cực: cực Bắc (North - N) và cực Nam (South - S). Các cực cùng tên thì đẩy nhau, khác tên thì hút nhau."
+  },
+  {
+    "id": 20,
+    "cauhoi": "Âm thanh truyền được trong môi trường nào?",
+    "dapan": "Chất rắn, chất lỏng, chất khí (không truyền được trong chân không)",
+    "luachon": [
+      "Chất rắn, chất lỏng, chất khí (không truyền được trong chân không)",
+      "Chỉ truyền được trong chất khí",
+      "Truyền được trong mọi môi trường kể cả chân không",
+      "Chỉ truyền được trong chất rắn"
+    ],
+    "subject": "vat-ly",
+    "grade": 7,
+    "explain": "Âm thanh truyền được trong các môi trường chất rắn, chất lỏng, chất khí. Âm không truyền được trong chân không vì không có môi trường vật chất dao động."
+  },
+  {
+    "id": 21,
+    "cauhoi": "Ánh sáng truyền theo đường gì?",
+    "dapan": "Đường thẳng trong môi trường trong suốt và đồng tính",
+    "luachon": [
+      "Đường thẳng trong môi trường trong suốt và đồng tính",
+      "Đường cong",
+      "Đường gấp khúc",
+      "Đường tròn"
+    ],
+    "subject": "vat-ly",
+    "grade": 7,
+    "explain": "Định luật truyền thẳng của ánh sáng: Trong môi trường trong suốt và đồng tính, ánh sáng truyền theo đường thẳng."
+  },
+  {
+    "id": 22,
+    "cauhoi": "Khối lượng riêng là gì?",
+    "dapan": "Khối lượng của một đơn vị thể tích chất đó",
+    "luachon": [
+      "Khối lượng của một đơn vị thể tích chất đó",
+      "Trọng lượng của chất đó",
+      "Thể tích của chất đó",
+      "Khối lượng của toàn bộ vật"
+    ],
+    "subject": "vat-ly",
+    "grade": 6,
+    "explain": "Khối lượng riêng của một chất được xác định bằng khối lượng của một đơn vị thể tích (1 m³) chất đó. Công thức: D = m/V. Đơn vị: kg/m³."
+  },
+  {
+    "id": 23,
+    "cauhoi": "Lực đẩy Ác-si-mét là gì?",
+    "dapan": "Lực đẩy chất lỏng tác dụng lên vật nhúng trong nó",
+    "luachon": [
+      "Lực đẩy chất lỏng tác dụng lên vật nhúng trong nó",
+      "Lực hút của Trái Đất tác dụng lên vật",
+      "Lực ma sát của chất lỏng",
+      "Áp suất của chất lỏng"
+    ],
+    "subject": "vat-ly",
+    "grade": 8,
+    "explain": "Lực đẩy Ác-si-mét là lực đẩy của chất lỏng (hoặc chất khí) tác dụng lên vật nhúng trong nó. Công thức: FA = d × V, trong đó d là trọng lượng riêng của chất lỏng, V là thể tích phần vật chìm."
+  },
+  {
+    "id": 24,
+    "cauhoi": "Đơn vị của công suất trong hệ SI là gì?",
+    "dapan": "Watt (W)",
+    "luachon": [
+      "Watt (W)",
+      "Joule (J)",
+      "Newton (N)",
+      "Pascal (Pa)"
+    ],
+    "subject": "vat-ly",
+    "grade": 8,
+    "explain": "Đơn vị công suất trong hệ SI là Watt (W), đặt tên theo nhà phát minh James Watt. 1 W = 1 J/s. Ngoài ra còn dùng kilowatt (kW), mã lực (HP)."
+  },
+  {
+    "id": 25,
+    "cauhoi": "Nguyên tử được cấu tạo từ những hạt nào? (Theo Vật lý)",
+    "dapan": "Electron, proton, neutron",
+    "luachon": [
+      "Electron, proton, neutron",
+      "Chỉ có proton và electron",
+      "Proton và neutron",
+      "Electron và neutron"
+    ],
+    "subject": "vat-ly",
+    "grade": 7,
+    "explain": "Nguyên tử được cấu tạo từ 3 loại hạt cơ bản: electron (mang điện tích âm, khối lượng rất nhỏ), proton (mang điện tích dương), neutron (không mang điện)."
+  }
+]

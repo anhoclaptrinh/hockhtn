@@ -1,0 +1,352 @@
+[
+  {
+    "id": 1,
+    "cauhoi": "Nguyên tử là gì?",
+    "dapan": "Hạt vô cùng nhỏ, trung hòa về điện",
+    "luachon": [
+      "Hạt vô cùng nhỏ, trung hòa về điện",
+      "Hạt mang điện tích dương",
+      "Hạt mang điện tích âm",
+      "Phân tử nhỏ nhất"
+    ],
+    "subject": "hoa-hoc",
+    "grade": 8,
+    "explain": "Nguyên tử là hạt vô cùng nhỏ và trung hòa về điện. Nguyên tử gồm hạt nhân mang điện tích dương và vỏ electron mang điện tích âm."
+  },
+  {
+    "id": 2,
+    "cauhoi": "Hạt nhân nguyên tử được cấu tạo bởi các hạt nào?",
+    "dapan": "Proton và neutron",
+    "luachon": [
+      "Proton và neutron",
+      "Proton và electron",
+      "Neutron và electron",
+      "Chỉ có proton"
+    ],
+    "subject": "hoa-hoc",
+    "grade": 8,
+    "explain": "Hạt nhân nguyên tử được cấu tạo từ proton (mang điện tích dương) và neutron (không mang điện). Electron chuyển động xung quanh hạt nhân."
+  },
+  {
+    "id": 3,
+    "cauhoi": "Đơn chất là gì?",
+    "dapan": "Chất tạo nên từ một nguyên tố hóa học",
+    "luachon": [
+      "Chất tạo nên từ một nguyên tố hóa học",
+      "Chất tạo nên từ hai nguyên tố trở lên",
+      "Hỗn hợp nhiều chất",
+      "Dung dịch đồng nhất"
+    ],
+    "subject": "hoa-hoc",
+    "grade": 8,
+    "explain": "Đơn chất là chất được tạo nên từ một nguyên tố hóa học duy nhất. Ví dụ: khí hidro (H₂), khí oxi (O₂), kim loại đồng (Cu)."
+  },
+  {
+    "id": 4,
+    "cauhoi": "Hợp chất là gì?",
+    "dapan": "Chất tạo nên từ hai nguyên tố hóa học trở lên",
+    "luachon": [
+      "Chất tạo nên từ hai nguyên tố hóa học trở lên",
+      "Chất tạo nên từ một nguyên tố hóa học",
+      "Hỗn hợp các đơn chất",
+      "Chất tinh khiết"
+    ],
+    "subject": "hoa-hoc",
+    "grade": 8,
+    "explain": "Hợp chất là chất được tạo nên từ hai nguyên tố hóa học trở lên. Ví dụ: nước (H₂O) gồm H và O, muối ăn (NaCl) gồm Na và Cl."
+  },
+  {
+    "id": 5,
+    "cauhoi": "Phản ứng hóa học là gì?",
+    "dapan": "Quá trình biến đổi chất này thành chất khác",
+    "luachon": [
+      "Quá trình biến đổi chất này thành chất khác",
+      "Sự thay đổi trạng thái của chất",
+      "Sự hòa tan chất trong nước",
+      "Quá trình bay hơi của chất lỏng"
+    ],
+    "subject": "hoa-hoc",
+    "grade": 8,
+    "explain": "Phản ứng hóa học là quá trình biến đổi chất này thành chất khác. Trong phản ứng, liên kết giữa các nguyên tử thay đổi làm cho phân tử này biến đổi thành phân tử khác."
+  },
+  {
+    "id": 6,
+    "cauhoi": "Định luật bảo toàn khối lượng phát biểu thế nào?",
+    "dapan": "Tổng khối lượng các chất sản phẩm bằng tổng khối lượng các chất tham gia",
+    "luachon": [
+      "Tổng khối lượng các chất sản phẩm bằng tổng khối lượng các chất tham gia",
+      "Khối lượng chất tham gia luôn lớn hơn sản phẩm",
+      "Khối lượng chất sản phẩm luôn lớn hơn chất tham gia",
+      "Khối lượng không thay đổi trong một số phản ứng"
+    ],
+    "subject": "hoa-hoc",
+    "grade": 8,
+    "explain": "Định luật bảo toàn khối lượng: Trong một phản ứng hóa học, tổng khối lượng của các sản phẩm bằng tổng khối lượng của các chất tham gia phản ứng."
+  },
+  {
+    "id": 7,
+    "cauhoi": "Mol là gì?",
+    "dapan": "Lượng chất có chứa 6,022 × 10²³ hạt vi mô",
+    "luachon": [
+      "Lượng chất có chứa 6,022 × 10²³ hạt vi mô",
+      "Đơn vị đo khối lượng của nguyên tử",
+      "Thể tích của chất khí",
+      "Nồng độ của dung dịch"
+    ],
+    "subject": "hoa-hoc",
+    "grade": 8,
+    "explain": "Mol là lượng chất có chứa 6,022 × 10²³ hạt vi mô (nguyên tử, phân tử, ion,...). Số 6,022 × 10²³ được gọi là số Avogadro (kí hiệu N)."
+  },
+  {
+    "id": 8,
+    "cauhoi": "Oxit là gì?",
+    "dapan": "Hợp chất gồm hai nguyên tố, trong đó có một nguyên tố là oxi",
+    "luachon": [
+      "Hợp chất gồm hai nguyên tố, trong đó có một nguyên tố là oxi",
+      "Hợp chất của kim loại với phi kim",
+      "Đơn chất của oxi",
+      "Hỗn hợp của oxi với các khí khác"
+    ],
+    "subject": "hoa-hoc",
+    "grade": 9,
+    "explain": "Oxit là hợp chất của hai nguyên tố, trong đó có một nguyên tố là oxi. Ví dụ: CO₂ (cacbon đioxit), CaO (canxi oxit), Fe₂O₃ (sắt III oxit)."
+  },
+  {
+    "id": 9,
+    "cauhoi": "Axit là gì?",
+    "dapan": "Phân tử gồm một hay nhiều nguyên tử H liên kết với gốc axit",
+    "luachon": [
+      "Phân tử gồm một hay nhiều nguyên tử H liên kết với gốc axit",
+      "Phân tử gồm kim loại liên kết với OH",
+      "Hợp chất của oxi với phi kim",
+      "Chất làm quỳ tím hóa xanh"
+    ],
+    "subject": "hoa-hoc",
+    "grade": 9,
+    "explain": "Axit là hợp chất mà phân tử gồm một hay nhiều nguyên tử hidro liên kết với gốc axit. Các nguyên tử hidro này có thể thay thế bằng kim loại. Ví dụ: HCl, H₂SO₄."
+  },
+  {
+    "id": 10,
+    "cauhoi": "Bazơ là gì?",
+    "dapan": "Phân tử gồm một nguyên tử kim loại liên kết với một hay nhiều nhóm OH",
+    "luachon": [
+      "Phân tử gồm một nguyên tử kim loại liên kết với một hay nhiều nhóm OH",
+      "Phân tử gồm H liên kết với gốc axit",
+      "Hợp chất của kim loại với phi kim",
+      "Chất làm quỳ tím hóa đỏ"
+    ],
+    "subject": "hoa-hoc",
+    "grade": 9,
+    "explain": "Bazơ là hợp chất mà phân tử gồm một nguyên tử kim loại liên kết với một hay nhiều nhóm hidroxit (-OH). Ví dụ: NaOH (natri hidroxit), Ca(OH)₂ (canxi hidroxit)."
+  },
+  {
+    "id": 11,
+    "cauhoi": "Muối là gì?",
+    "dapan": "Hợp chất gồm kim loại liên kết với gốc axit",
+    "luachon": [
+      "Hợp chất gồm kim loại liên kết với gốc axit",
+      "Hợp chất gồm H liên kết với gốc axit",
+      "Hợp chất gồm kim loại liên kết với OH",
+      "Đơn chất kim loại"
+    ],
+    "subject": "hoa-hoc",
+    "grade": 9,
+    "explain": "Muối là hợp chất mà phân tử gồm một hay nhiều nguyên tử kim loại liên kết với một hay nhiều gốc axit. Ví dụ: NaCl (natri clorua), CaCO₃ (canxi cacbonat)."
+  },
+  {
+    "id": 12,
+    "cauhoi": "Phản ứng trung hòa là gì?",
+    "dapan": "Phản ứng giữa axit và bazơ tạo thành muối và nước",
+    "luachon": [
+      "Phản ứng giữa axit và bazơ tạo thành muối và nước",
+      "Phản ứng giữa kim loại và phi kim",
+      "Phản ứng giữa oxit và nước",
+      "Phản ứng phân hủy"
+    ],
+    "subject": "hoa-hoc",
+    "grade": 9,
+    "explain": "Phản ứng trung hòa là phản ứng giữa axit và bazơ, sản phẩm tạo thành là muối và nước. Ví dụ: HCl + NaOH → NaCl + H₂O."
+  },
+  {
+    "id": 13,
+    "cauhoi": "Dãy hoạt động hóa học của kim loại nào sau đây đúng?",
+    "dapan": "K, Na, Mg, Al, Zn, Fe, Pb, H, Cu, Ag, Au",
+    "luachon": [
+      "K, Na, Mg, Al, Zn, Fe, Pb, H, Cu, Ag, Au",
+      "Au, Ag, Cu, H, Pb, Fe, Zn, Al, Mg, Na, K",
+      "Na, K, Mg, Al, Fe, Zn, Pb, H, Cu, Ag, Au",
+      "K, Na, Al, Mg, Zn, Fe, Pb, H, Cu, Ag, Au"
+    ],
+    "subject": "hoa-hoc",
+    "grade": 9,
+    "explain": "Dãy hoạt động hóa học của kim loại: K, Na, Mg, Al, Zn, Fe, Pb, H, Cu, Ag, Au. Kim loại đứng trước H phản ứng với dung dịch axit giải phóng H₂."
+  },
+  {
+    "id": 14,
+    "cauhoi": "Tính chất hóa học của oxi là gì?",
+    "dapan": "Oxi là phi kim hoạt động mạnh, dễ dàng tham gia phản ứng với nhiều kim loại, phi kim và hợp chất",
+    "luachon": [
+      "Oxi là phi kim hoạt động mạnh, dễ dàng tham gia phản ứng với nhiều kim loại, phi kim và hợp chất",
+      "Oxi là phi kim yếu, chỉ phản ứng với một số ít chất",
+      "Oxi không tham gia phản ứng hóa học",
+      "Oxi chỉ phản ứng với kim loại"
+    ],
+    "subject": "hoa-hoc",
+    "grade": 8,
+    "explain": "Oxi là phi kim hoạt động mạnh, đặc biệt ở nhiệt độ cao. Oxi tác dụng với hầu hết kim loại (trừ Au, Pt) tạo oxit, tác dụng với nhiều phi kim và hợp chất."
+  },
+  {
+    "id": 15,
+    "cauhoi": "Nước có công thức hóa học là gì?",
+    "dapan": "H₂O",
+    "luachon": [
+      "H₂O",
+      "HO",
+      "H₂O₂",
+      "OH₂"
+    ],
+    "subject": "hoa-hoc",
+    "grade": 8,
+    "explain": "Nước có công thức hóa học là H₂O, gồm 2 nguyên tử H và 1 nguyên tử O liên kết với nhau bằng liên kết cộng hóa trị."
+  },
+  {
+    "id": 16,
+    "cauhoi": "Nguyên tố hóa học là gì?",
+    "dapan": "Tập hợp các nguyên tử cùng loại, có cùng số proton trong hạt nhân",
+    "luachon": [
+      "Tập hợp các nguyên tử cùng loại, có cùng số proton trong hạt nhân",
+      "Tập hợp các nguyên tử có cùng số neutron",
+      "Tập hợp các phân tử giống nhau",
+      "Tập hợp các chất có tính chất giống nhau"
+    ],
+    "subject": "hoa-hoc",
+    "grade": 8,
+    "explain": "Nguyên tố hóa học là tập hợp những nguyên tử cùng loại, có cùng số proton trong hạt nhân. Mỗi nguyên tố được biểu diễn bằng kí hiệu hóa học riêng."
+  },
+  {
+    "id": 17,
+    "cauhoi": "Phân tử khối là gì?",
+    "dapan": "Khối lượng của một phân tử tính bằng đơn vị cacbon (đvC)",
+    "luachon": [
+      "Khối lượng của một phân tử tính bằng đơn vị cacbon (đvC)",
+      "Khối lượng của một nguyên tử tính bằng gam",
+      "Tổng số proton trong phân tử",
+      "Khối lượng mol của chất"
+    ],
+    "subject": "hoa-hoc",
+    "grade": 8,
+    "explain": "Phân tử khối là khối lượng của một phân tử tính bằng đơn vị cacbon (đvC), bằng tổng nguyên tử khối của các nguyên tử trong phân tử."
+  },
+  {
+    "id": 18,
+    "cauhoi": "Hiđro có tính chất gì đặc biệt?",
+    "dapan": "Nhẹ nhất trong các chất khí, có tính khử mạnh",
+    "luachon": [
+      "Nhẹ nhất trong các chất khí, có tính khử mạnh",
+      "Nặng nhất trong các chất khí",
+      "Không màu, không mùi, không cháy",
+      "Có tính oxi hóa mạnh"
+    ],
+    "subject": "hoa-hoc",
+    "grade": 8,
+    "explain": "Hiđro là chất khí nhẹ nhất trong tất cả các chất khí. Ở nhiệt độ thích hợp, hiđro có tính khử mạnh, có thể tác dụng với oxi và nhiều oxit kim loại."
+  },
+  {
+    "id": 19,
+    "cauhoi": "Công thức tính nồng độ phần trăm (C%) của dung dịch?",
+    "dapan": "C% = (m chất tan / m dung dịch) × 100%",
+    "luachon": [
+      "C% = (m chất tan / m dung dịch) × 100%",
+      "C% = (m dung dịch / m chất tan) × 100%",
+      "C% = (m chất tan / m dung môi) × 100%",
+      "C% = (n chất tan / V dung dịch) × 100%"
+    ],
+    "subject": "hoa-hoc",
+    "grade": 8,
+    "explain": "Nồng độ phần trăm (C%) của dung dịch cho biết số gam chất tan có trong 100 gam dung dịch. Công thức: C% = (m_ct / m_dd) × 100%."
+  },
+  {
+    "id": 20,
+    "cauhoi": "Nguyên tử khối là gì?",
+    "dapan": "Khối lượng của nguyên tử tính bằng đơn vị cacbon (đvC)",
+    "luachon": [
+      "Khối lượng của nguyên tử tính bằng đơn vị cacbon (đvC)",
+      "Khối lượng của hạt nhân nguyên tử",
+      "Số proton trong nguyên tử",
+      "Khối lượng của electron"
+    ],
+    "subject": "hoa-hoc",
+    "grade": 8,
+    "explain": "Nguyên tử khối là khối lượng của một nguyên tử tính bằng đơn vị cacbon (đvC). Mỗi nguyên tố có nguyên tử khối riêng biệt."
+  },
+  {
+    "id": 21,
+    "cauhoi": "Nhóm nguyên tử là gì?",
+    "dapan": "Tập hợp các nguyên tử liên kết với nhau, mang đầy đủ tính chất của một chất",
+    "luachon": [
+      "Tập hợp các nguyên tử liên kết với nhau, mang đầy đủ tính chất của một chất",
+      "Một nguyên tử duy nhất",
+      "Hỗn hợp các nguyên tử khác loại",
+      "Các hạt electron trong nguyên tử"
+    ],
+    "subject": "hoa-hoc",
+    "grade": 8,
+    "explain": "Nhóm nguyên tử là tập hợp các nguyên tử liên kết với nhau, mang đầy đủ tính chất của một chất. Ví dụ: nhóm -OH, nhóm -SO₄, nhóm -NO₃."
+  },
+  {
+    "id": 22,
+    "cauhoi": "Chất khí nào sau đây nặng hơn không khí?",
+    "dapan": "CO₂",
+    "luachon": [
+      "CO₂",
+      "H₂",
+      "CH₄",
+      "He"
+    ],
+    "subject": "hoa-hoc",
+    "grade": 8,
+    "explain": "CO₂ (cacbon đioxit) có phân tử khối 44, nặng hơn không khí (≈29). H₂, CH₄, He đều nhẹ hơn không khí."
+  },
+  {
+    "id": 23,
+    "cauhoi": "Phản ứng phân hủy là gì?",
+    "dapan": "Một chất bị phân tích thành hai hay nhiều chất mới",
+    "luachon": [
+      "Một chất bị phân tích thành hai hay nhiều chất mới",
+      "Hai hay nhiều chất kết hợp với nhau tạo thành một chất mới",
+      "Một chất tác dụng với oxi",
+      "Phản ứng trao đổi ion"
+    ],
+    "subject": "hoa-hoc",
+    "grade": 8,
+    "explain": "Phản ứng phân hủy là phản ứng hóa học trong đó một chất bị phân tích thành hai hay nhiều chất mới. Ví dụ: 2KMnO₄ → K₂MnO₄ + MnO₂ + O₂."
+  },
+  {
+    "id": 24,
+    "cauhoi": "Kim loại nào tác dụng được với nước ở nhiệt độ thường?",
+    "dapan": "Na, K",
+    "luachon": [
+      "Na, K",
+      "Fe, Cu",
+      "Al, Zn",
+      "Ag, Au"
+    ],
+    "subject": "hoa-hoc",
+    "grade": 8,
+    "explain": "Các kim loại kiềm như Na, K tác dụng mạnh với nước ở nhiệt độ thường tạo thành dung dịch bazơ và giải phóng khí hiđro. Fe, Cu, Al, Zn không phản ứng với nước ở nhiệt độ thường."
+  },
+  {
+    "id": 25,
+    "cauhoi": "Dung dịch là gì?",
+    "dapan": "Hỗn hợp đồng nhất của dung môi và chất tan",
+    "luachon": [
+      "Hỗn hợp đồng nhất của dung môi và chất tan",
+      "Hỗn hợp không đồng nhất của các chất",
+      "Chất tinh khiết",
+      "Huyền phù của các chất rắn trong nước"
+    ],
+    "subject": "hoa-hoc",
+    "grade": 8,
+    "explain": "Dung dịch là hỗn hợp đồng nhất của dung môi và chất tan. Trong dung dịch, các phân tử chất tan phân bố đều trong dung môi."
+  }
+]

@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KHTN Learning - Khoa học Tự nhiên THCS</title>
+  <meta name="description" content="Nền tảng học tập Khoa học Tự nhiên cho học sinh THCS - Hóa học, Vật lý, Sinh học">
+  <meta name="theme-color" content="#6c5ce7">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="/css/main.css">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/light-theme-ultra.css">
+</head>
+<body>
+  <!-- Hidden containers for Epic Effects -->
+  <canvas id="starfield-canvas"></canvas>
+  <div id="bubble-container"></div>
+  <div id="confetti-container"></div>
+
+  <!-- Cursor Glow Follower (UI Enhance) -->
+  <div id="cursor-glow"></div>
+
+  <!-- Back to Top Button -->
+  <div id="back-to-top" class="back-to-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</div>
+
+  <!-- Page Transition Overlay -->
+  <div id="page-transition-overlay" class="page-transition-overlay"></div>
+
+  <!-- Loading Screen -->
+  <div id="loadingScreen">
+    <div class="loading-logo">🔬 KHTN</div>
+    <div class="loading-spinner"></div>
+    <div class="loading-text">Đang tải dữ liệu...</div>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <nav>
+      <a class="nav-brand" onclick="App.navigate('/')">
+        <span class="nav-brand-icon">🧪</span>
+        <span class="nav-brand-text">KHTN Learn</span>
+      </a>
+      <div class="nav-links">
+        <a class="nav-link" data-route="/" onclick="App.navigate('/')">🏠 Trang chủ</a>
+        <a class="nav-link" data-route="/dashboard" onclick="App.navigate('/dashboard')">📊 Học tập</a>
+        <a class="nav-link" data-route="/leaderboard" onclick="App.navigate('/leaderboard')">🏆 Xếp hạng</a>
+        <a class="nav-link" data-route="/study" onclick="App.navigate('/study')">📖 Học bài</a>
+        <a class="nav-link" data-route="/achievements" onclick="App.navigate('/achievements')">🎯 Thành tích</a>
+      </div>
+      <div class="nav-actions">
+        <button class="theme-toggle">🌙</button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main App -->
+  <main id="app"></main>
+
+  <!-- Templates for advanced features -->
+
+  <!-- Periodic Table Template -->
+  <template id="periodic-table-tpl">
+    <div class="pt-container">
+      <div class="pt-header">
+        <h2>🧪 Bảng Tuần Hoàn 118 Nguyên Tố Hóa Học</h2>
+        <p>Bấm vào nguyên tố để xem chi tiết</p>
+        <div class="pt-search">
+          <input type="text" id="pt-search-input" placeholder="🔍 Tìm nguyên tố (tên/ký hiệu)..." oninput="App.filterPTElements(this.value)">
+        </div>
+      </div>
+      <div class="pt-legend" id="pt-legend"></div>
+      <div class="periodic-table-grid" id="periodic-table-grid"></div>
+      <div class="pt-spacer">
+        <div class="pt-series-label">* Họ Lanthanide</div>
+        <div class="pt-series-label">** Họ Actinide</div>
+      </div>
+      <div class="periodic-table-grid" id="periodic-table-lanthanide"></div>
+      <!-- Element Detail Panel -->
+      <div class="element-detail-overlay" id="element-detail-overlay" onclick="App.closeElementDetail()"></div>
+      <div class="element-detail-panel" id="element-detail-panel">
+        <button class="element-detail-close" onclick="App.closeElementDetail()">✕</button>
+        <div id="element-detail-content"></div>
+      </div>
+    </div>
+  </template>
+
+  <!-- Human Body Template -->
+  <template id="human-body-tpl">
+    <div class="hb-container">
+      <h2>🧬 Giải Phẫu Cơ Thể Người</h2>
+      <p>Khám phá các hệ cơ quan trong cơ thể người</p>
+      <div class="hb-layout">
+        <div class="hb-svg-container">
+          <svg viewBox="0 0 280 500" class="human-body-svg" xmlns="http://www.w3.org/2000/svg">
+            <!-- Head/Brain -->
+            <g class="organ" data-system="thần kinh" data-organ="não">
+              <ellipse cx="140" cy="45" rx="35" ry="40" fill="#FFE0B2" stroke="#8D6E63" stroke-width="1.5"/>
+              <path d="M120 35 Q140 20 160 35 Q155 45 140 48 Q125 45 120 35Z" fill="#FF8A80" stroke="#C62828" stroke-width="1" opacity="0.7"/>
+              <path d="M125 48 Q140 42 155 48 Q150 58 140 60 Q130 58 125 48Z" fill="#FF8A80" stroke="#C62828" stroke-width="1" opacity="0.5"/>
+            </g>
+            <!-- Eyes -->
+            <g class="organ" data-system="thần kinh">
+              <circle cx="125" cy="40" r="5" fill="white" stroke="#333" stroke-width="1"/>
+              <circle cx="155" cy="40" r="5" fill="white" stroke="#333" stroke-width="1"/>
+              <circle cx="125" cy="40" r="2.5" fill="#333"/>
+              <circle cx="155" cy="40" r="2.5" fill="#333"/>
+            </g>
+            <!-- Neck -->
+            <rect x="130" y="82" width="20" height="15" rx="5" fill="#FFE0B2" stroke="#8D6E63" stroke-width="1"/>
+            <!-- Lungs -->
+            <g class="organ" data-system="hô hấp" data-organ="phổi">
+              <ellipse cx="115" cy="130" rx="25" ry="30" fill="#FFF3E0" stroke="#BF360C" stroke-width="1.5"/>
+              <ellipse cx="165" cy="130" rx="25" ry="30" fill="#FFF3E0" stroke="#BF360C" stroke-width="1.5"/>
+              <path d="M115 115 Q120 130 115 145" stroke="#BF360C" stroke-width="0.8" fill="none" opacity="0.4"/>
+              <path d="M165 115 Q160 130 165 145" stroke="#BF360C" stroke-width="0.8" fill="none" opacity="0.4"/>
+            </g>
+            <!-- Trachea -->
+            <path class="organ" data-system="hô hấp" d="M140 97 L140 115" stroke="#8D6E63" stroke-width="4" fill="none" stroke-linecap="round"/>
+            <!-- Heart -->
+            <g class="organ" data-system="tuần hoàn" data-organ="tim">
+              <path d="M135 118 C135 108 145 105 150 112 C155 105 165 108 165 118 C165 128 150 138 150 138 C150 138 135 128 135 118Z" fill="#FF8A80" stroke="#C62828" stroke-width="1.5"/>
+              <path d="M145 118 L150 128 L155 118" fill="none" stroke="#C62828" stroke-width="1" opacity="0.5"/>
+            </g>
+            <!-- Stomach -->
+            <g class="organ" data-system="tiêu hóa" data-organ="dạ dày">
+              <ellipse cx="140" cy="170" rx="20" ry="14" fill="#FFCCBC" stroke="#BF360C" stroke-width="1.5"/>
+              <path d="M125 168 Q140 155 155 168" stroke="#BF360C" stroke-width="0.8" fill="none"/>
+            </g>
+            <!-- Liver -->
+            <g class="organ" data-system="tiêu hóa" data-organ="gan">
+              <path d="M148 152 Q165 148 170 158 Q165 168 148 162Z" fill="#C8E6C9" stroke="#2E7D32" stroke-width="1.2"/>
+            </g>
+            <!-- Intestines -->
+            <g class="organ" data-system="tiêu hóa">
+              <path d="M125 180 Q140 175 155 180 Q158 195 145 200 Q132 195 135 185 Q140 190 145 187" fill="none" stroke="#8D6E63" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M128 195 Q155 210 152 220 Q140 225 130 218" fill="none" stroke="#8D6E63" stroke-width="2" stroke-linecap="round"/>
+            </g>
+            <!-- Kidneys -->
+            <g class="organ" data-system="bài tiết" data-organ="thận">
+              <ellipse cx="118" cy="185" rx="10" ry="7" fill="#BBDEFB" stroke="#1565C0" stroke-width="1" transform="rotate(-15 118 185)"/>
+              <ellipse cx="162" cy="185" rx="10" ry="7" fill="#BBDEFB" stroke="#1565C0" stroke-width="1" transform="rotate(15 162 185)"/>
+            </g>
+            <!-- Bladder -->
+            <g class="organ" data-system="bài tiết">
+              <ellipse cx="140" cy="230" rx="12" ry="8" fill="#BBDEFB" stroke="#1565C0" stroke-width="1"/>
+            </g>
+            <!-- Spine -->
+            <path class="organ" data-system="xương" data-organ="cột sống" d="M140 95 L140 245" stroke="#A1887F" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.6"/>
+            <path class="organ" data-system="xương" d="M140 245 L140 380" stroke="#A1887F" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.4"/>
+            <!-- Ribs -->
+            <g class="organ" data-system="xương" data-organ="xương sườn">
+              <path d="M115 120 Q110 130 108 145" fill="none" stroke="#A1887F" stroke-width="2.5" opacity="0.6"/>
+              <path d="M165 120 Q170 130 172 145" fill="none" stroke="#A1887F" stroke-width="2.5" opacity="0.6"/>
+              <path d="M115 135 Q110 145 108 155" fill="none" stroke="#A1887F" stroke-width="2" opacity="0.5"/>
+              <path d="M165 135 Q170 145 172 155" fill="none" stroke="#A1887F" stroke-width="2" opacity="0.5"/>
+            </g>
+            <!-- Arms -->
+            <g class="organ" data-system="xương">
+              <path d="M105 100 Q85 130 80 170" fill="none" stroke="#A1887F" stroke-width="3.5" stroke-linecap="round"/>
+              <path d="M175 100 Q195 130 200 170" fill="none" stroke="#A1887F" stroke-width="3.5" stroke-linecap="round"/>
+            </g>
+            <!-- Legs -->
+            <g class="organ" data-system="xương">
+              <path d="M125 245 Q120 300 125 360 Q128 390 130 420" fill="none" stroke="#A1887F" stroke-width="4" stroke-linecap="round"/>
+              <path d="M155 245 Q160 300 155 360 Q152 390 150 420" fill="none" stroke="#A1887F" stroke-width="4" stroke-linecap="round"/>
+            </g>
+            <!-- Muscles (arms) -->
+            <g class="organ" data-system="cơ">
+              <path d="M105 100 Q92 125 88 145" fill="none" stroke="#FF8A80" stroke-width="5" stroke-linecap="round" opacity="0.4"/>
+              <path d="M175 100 Q188 125 192 145" fill="none" stroke="#FF8A80" stroke-width="5" stroke-linecap="round" opacity="0.4"/>
+            </g>
+            <!-- Muscles (legs) -->
+            <g class="organ" data-system="cơ">
+              <path d="M125 245 Q118 290 122 340" fill="none" stroke="#FF8A80" stroke-width="6" stroke-linecap="round" opacity="0.35"/>
+              <path d="M155 245 Q162 290 158 340" fill="none" stroke="#FF8A80" stroke-width="6" stroke-linecap="round" opacity="0.35"/>
+            </g>
+            <!-- Blood vessels -->
+            <g class="organ" data-system="tuần hoàn">
+              <path d="M150 125 Q155 135 150 150" fill="none" stroke="#EF5350" stroke-width="1.5" opacity="0.4"/>
+              <path d="M115 130 Q100 145 105 165" fill="none" stroke="#EF5350" stroke-width="1.5" opacity="0.4"/>
+              <path d="M165 130 Q180 145 175 165" fill="none" stroke="#42A5F5" stroke-width="1.5" opacity="0.4"/>
+            </g>
+            <!-- Pancreas -->
+            <g class="organ" data-system="nội tiết" data-organ="tụy">
+              <ellipse cx="140" cy="158" rx="15" ry="4" fill="#FFF9C4" stroke="#F9A825" stroke-width="1"/>
+            </g>
+            <!-- Thyroid -->
+            <g class="organ" data-system="nội tiết" data-organ="tuyến giáp">
+              <ellipse cx="140" cy="100" rx="8" ry="5" fill="#FFF9C4" stroke="#F9A825" stroke-width="1"/>
+            </g>
+            <!-- Lymph nodes -->
+            <g class="organ" data-system="bạch huyết">
+              <circle cx="108" cy="140" r="2.5" fill="#CE93D8" opacity="0.6"/>
+              <circle cx="172" cy="140" r="2.5" fill="#CE93D8" opacity="0.6"/>
+              <circle cx="110" cy="160" r="2" fill="#CE93D8" opacity="0.5"/>
+              <circle cx="170" cy="160" r="2" fill="#CE93D8" opacity="0.5"/>
+            </g>
+          </svg>
+        </div>
+        <div class="hb-controls">
+          <button class="hb-btn active" data-system="tổng quan" onclick="App.selectBodySystem('tổng quan')">👤 Tổng quan</button>
+          <button class="hb-btn" data-system="xương" onclick="App.selectBodySystem('xương')">🦴 Xương</button>
+          <button class="hb-btn" data-system="cơ" onclick="App.selectBodySystem('cơ')">💪 Cơ</button>
+          <button class="hb-btn" data-system="tuần hoàn" onclick="App.selectBodySystem('tuần hoàn')">❤️ Tuần hoàn</button>
+          <button class="hb-btn" data-system="hô hấp" onclick="App.selectBodySystem('hô hấp')">🫁 Hô hấp</button>
+          <button class="hb-btn" data-system="tiêu hóa" onclick="App.selectBodySystem('tiêu hóa')">🍽️ Tiêu hóa</button>
+          <button class="hb-btn" data-system="thần kinh" onclick="App.selectBodySystem('thần kinh')">🧠 Thần kinh</button>
+          <button class="hb-btn" data-system="bài tiết" onclick="App.selectBodySystem('bài tiết')">🔬 Bài tiết</button>
+          <button class="hb-btn" data-system="nội tiết" onclick="App.selectBodySystem('nội tiết')">🧪 Nội tiết</button>
+          <button class="hb-btn" data-system="sinh dục" onclick="App.selectBodySystem('sinh dục')">👶 Sinh dục</button>
+          <button class="hb-btn" data-system="bạch huyết" onclick="App.selectBodySystem('bạch huyết')">🛡️ Bạch huyết</button>
+        </div>
+      </div>
+    </div>
+  </template>
+
+  <!-- Experiments Templates -->
+  <template id="experiments-tpl">
+    <div class="exp-container">
+      <h2>🔬 8 Thí Nghiệm Vật Lý Tương Tác</h2>
+      <p>Trải nghiệm các hiện tượng vật lý qua mô phỏng trực quan</p>
+      <div class="exp-grid" id="experiments-container"></div>
+    </div>
+  </template>
+
+  <!-- Study Mode Template (rendered dynamically by main.js) -->
+  <template id="study-tpl">
+    <div class="study-container">
+      <div class="study-header">
+        <h1>📖 Chế độ Học tập</h1>
+        <p>Học với flashcards và câu hỏi có đáp án</p>
+      </div>
+      <div class="study-subjects" id="study-subjects">
+        <button class="study-subject-btn" data-subject="hoa-hoc" onclick="App.startStudyMode('hoa-hoc')">🧪 Hóa Học</button>
+        <button class="study-subject-btn" data-subject="vat-ly" onclick="App.startStudyMode('vat-ly')">⚡ Vật Lý</button>
+        <button class="study-subject-btn" data-subject="sinh-hoc" onclick="App.startStudyMode('sinh-hoc')">🧬 Sinh Học</button>
+      </div>
+      <div id="study-content"></div>
+    </div>
+  </template>
+
+  <!-- Achievements Template -->
+  <template id="achievements-tpl">
+    <div class="achievements-container">
+      <h1>🎯 Thành tích</h1>
+      <p>Hoàn thành các thử thách để nhận huy hiệu</p>
+      <div class="achievements-grid" id="achievements-grid">
+        <div style="text-align:center;padding:40px;color:var(--text-light)">⏳ Đang tải...</div>
+      </div>
+    </div>
+  </template>
+
+  <!-- Scripts -->
+  <script src="/js/modules/api.js"></script>
+  <script src="/js/modules/auth.js"></script>
+  <script src="/js/modules/quiz.js"></script>
+  <script src="/js/modules/dashboard.js"></script>
+  <script src="/js/features.js"></script>
+  <script src="/js/experiments.js"></script>
+  <script src="/js/ui-enhance.js"></script>
+  <script src="/js/epic-effects.js"></script>
+  <script src="/js/light-effects-premium.js"></script>
+  <script src="/js/main.js"></script>
+
+</body>
+</html>
